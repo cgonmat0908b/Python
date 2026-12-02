@@ -17,7 +17,5 @@ class TarjetaCredito(Tarjeta):
     def pagar_deudas(self):
         if self.saldo < self.deuda_acumulada:
             raise ValueError("Saldo insuficiente")
-
-        pagar = self.saldo - self.deuda_acumulada
         self.saldo -= self.deuda_acumulada
         self.deuda_acumulada = 0
