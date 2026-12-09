@@ -1,0 +1,53 @@
+# Casos normales
+# 1. Acciones de nvda en euros
+# 2. Acciones de nvda en dólares
+# 3. Acciones de nvda en libras
+
+from ex import *
+import pytest
+
+def test_nvdaEuros(): 
+
+    resultado = convertir_acciones("NVDA",1, "euro")
+
+    assert resultado == 156.2
+
+def test_nvdaDolares():
+
+    resultado = convertir_acciones("NVDA",1, "dolar")
+    
+    assert resultado == 171.82
+
+def test_nvdaLibras():
+
+    resultado = convertir_acciones("NVDA",1, "libra")
+        
+    assert resultado == 129.65
+
+def test_sonyEuros():
+
+    resultado = convertir_acciones("SONY",1, "euro")
+    
+    assert resultado == 24.16
+
+def test_sonyDolares():
+
+    resultado = convertir_acciones("SONY",1, "dolar")
+        
+    assert resultado == 26.58
+
+def test_sonyLibras():
+
+    resultado = convertir_acciones("SONY",1, "libra")
+        
+    assert resultado == 20.05
+
+def test_bmwEuros():
+
+
+def test_bmwDolares():
+
+
+def test_bmwLibras():
+
+
