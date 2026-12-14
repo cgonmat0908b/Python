@@ -44,10 +44,19 @@ def test_sonyLibras():
 
 def test_bmwEuros():
 
+    resultado = convertir_acciones("BMW",1, "euro")
+            
+    assert resultado == 58.12
 
 def test_bmwDolares():
+
+    resultado = convertir_acciones("BMW",1, "dolar")
+                
+    assert resultado == 63.93
 
 
 def test_bmwLibras():
 
-
+    resultado = convertir_acciones("BMW",1, "libra")
+                
+    assert resultado == 48.24
