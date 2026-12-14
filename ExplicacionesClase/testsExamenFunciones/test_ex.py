@@ -60,3 +60,15 @@ def test_bmwLibras():
     resultado = convertir_acciones("BMW",1, "libra")
                 
     assert resultado == 48.24
+
+def test_Tipo_numAcciones():
+    with pytest.raises(TypeError):
+        convertir_acciones("NVDA","Hola","libra")
+
+def test_Tipo_compania():
+    with pytest.raises(TypeError):
+        convertir_acciones("NVDA","Hola","libra")
+
+def test_Tipo_numAcciones():
+    with pytest.raises(TypeError):
+        convertir_acciones("NVDA","Hola","libra")
